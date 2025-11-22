@@ -1,0 +1,53 @@
+.bounce-card {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    overflow: hidden;
+}
+
+.bounce-card-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+    text-align: center;
+}
+
+.bounce-card-icon {
+    font-size: var(--text-3xl);
+}
+
+.bounce-card-title {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.bounce-card-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center,
+            var(--card-color),
+            transparent 70%);
+    opacity: 0.2;
+    transition: opacity var(--transition-base);
+    z-index: 1;
+}
+
+.bounce-card:hover .bounce-card-bg {
+    opacity: 0.4;
+}
+
+.bounce-card:hover {
+    border-color: var(--card-color);
+    box-shadow: 0 0 20px var(--card-color);
+}

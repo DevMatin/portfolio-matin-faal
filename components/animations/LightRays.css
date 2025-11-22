@@ -1,0 +1,73 @@
+.light-rays-container {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: var(--color-bg-primary);
+    z-index: 0;
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+}
+
+.light-ray {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg at 50% 50%,
+            transparent 0deg,
+            rgba(168, 85, 247, 0.05) 20deg,
+            transparent 40deg,
+            rgba(6, 182, 212, 0.05) 60deg,
+            transparent 80deg,
+            rgba(236, 72, 153, 0.05) 100deg,
+            transparent 120deg);
+    animation: rotate-rays 20s linear infinite;
+    opacity: 0.5;
+    transform-origin: center;
+}
+
+.ray-2 {
+    animation-direction: reverse;
+    animation-duration: 25s;
+    background: conic-gradient(from 180deg at 50% 50%,
+            transparent 0deg,
+            rgba(59, 130, 246, 0.05) 30deg,
+            transparent 60deg,
+            rgba(168, 85, 247, 0.05) 90deg,
+            transparent 120deg);
+}
+
+.ray-3 {
+    animation-duration: 30s;
+    opacity: 0.3;
+    background: radial-gradient(circle at var(--mouse-x) var(--mouse-y),
+            rgba(168, 85, 247, 0.15) 0%,
+            transparent 40%);
+    animation: none;
+    /* Follows mouse */
+    transition: background 0.2s ease;
+}
+
+.light-source {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 500px;
+    background: radial-gradient(ellipse at top,
+            rgba(168, 85, 247, 0.15),
+            transparent 70%);
+    pointer-events: none;
+}
+
+@keyframes rotate-rays {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

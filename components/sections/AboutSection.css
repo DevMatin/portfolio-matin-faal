@@ -1,0 +1,41 @@
+.about-section {
+    background: var(--color-bg-primary);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+    font-size: var(--text-5xl);
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-text {
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.skills-title {
+    text-align: center;
+    margin: var(--spacing-2xl) 0 var(--spacing-lg);
+    font-size: var(--text-2xl);
+    color: var(--color-text-primary);
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .skills-grid {
+        gap: var(--spacing-sm);
+    }
+}

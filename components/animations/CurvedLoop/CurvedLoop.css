@@ -1,0 +1,19 @@
+.curved-loop {
+    position: relative;
+    animation: curved-loop-rotate 20s linear infinite;
+}
+
+.curved-loop-char {
+    position: absolute;
+    left: 50%;
+    display: inline-block;
+    color: var(--color-text-primary);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+@keyframes curved-loop-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}

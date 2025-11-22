@@ -1,0 +1,8 @@
+.blur-text-container {
+    display: inline-block;
+    overflow: hidden;
+}
+
+.blur-text-element {
+    will-change: transform, filter, opacity;
+}

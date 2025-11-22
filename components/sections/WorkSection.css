@@ -1,0 +1,25 @@
+.work-section {
+    background: var(--color-bg-secondary);
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: var(--text-xl);
+    color: var(--color-text-secondary);
+    margin-top: calc(var(--spacing-md) * -1);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-2xl);
+}
+
+@media (max-width: 768px) {
+    .work-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+}

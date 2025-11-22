@@ -1,0 +1,34 @@
+.curved-text-container {
+    position: relative;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+.curved-text-inner {
+    position: relative;
+    animation: spin 20s linear infinite;
+}
+
+.curved-char {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    display: inline-block;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    letter-spacing: 0.1em;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
